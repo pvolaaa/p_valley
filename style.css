@@ -1,0 +1,120 @@
+/* --- FOND ROSE --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9acb, #ffb6d9, #ffd6e9);
+}
+
+/* --- BOÎTE CENTRALE --- */
+.container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 35px 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* --- TITRE --- */
+h1 {
+  font-size: 1.9rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+/* --- TEXTE --- */
+p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* --- BOUTONS --- */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+#yesBtn, #noBtn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* --- BOUTON OUI --- */
+#yesBtn {
+  background: #ff4b9a;
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 75, 154, 0.4);
+}
+
+/* --- BOUTON NON --- */
+#noBtn {
+  background: white;
+  color: #ff4b9a;
+  border: 2px solid #ff4b9a;
+}
+
+/* --- MESSAGE FINAL --- */
+#finalMessage {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #d63384;
+  font-weight: bold;
+}
+/* --- MESSAGE RÉACTION --- */
+#reactionMessage {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #883030;
+  min-height: 30px;
+  font-weight: 600;
+}
+
+/* --- MINI-JEU : CŒURS QUI TOMBENT --- */
+#gameArea {
+  margin-top: 30px;
+  height: 200px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.2);
+  position: relative;
+  overflow: hidden;
+  display: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 30px;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  from { top: -40px; }
+  to { top: 220px; }
+}
+
+/* --- ANIMATION D'APPARITION --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- MESSAGE FINAL --- */
+#finalMessage {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  color: #883030;
+  font-weight: bold;
+  display: none;
+}
